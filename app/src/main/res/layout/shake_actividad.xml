@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shakeLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+
+    android:padding="24dp"
+
+    >
+
+
+    <TextView
+        android:id="@+id/tvShakeTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Intensidad del vicio:"
+        android:fontFamily="monospace"
+        android:textSize="24dp"/>
+
+    <TextView
+        android:id="@+id/tvShakeValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0.0"
+        android:fontFamily="monospace"
+        android:textSize="24dp"/>
+
+    <TextView
+        android:id="@+id/tvShakeLevel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nivel:Quieto"
+        android:fontFamily="monospace"
+        android:textSize="24dp"/>
+
+    <Button
+        android:id="@+id/btnFinalizar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:text="Finalizar Actividad" />
+</LinearLayout>

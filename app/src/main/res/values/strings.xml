@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Registro_actividad</string>
+    <style name="Theme.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
